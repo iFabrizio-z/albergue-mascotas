@@ -42,14 +42,14 @@ public class GestionDonacion extends javax.swing.JDialog {
         super(parent, modal);
         this.sistema = sistema;
         initComponents();
+        actualizarLabelMonto();
+        setLocationRelativeTo(parent);
         setLocationRelativeTo(parent);
         configurarVentana();
         configurarTablas();
         cargarDonaciones();
         configurarBuscadores();
         cargarLogo();
-
-       
 
         // Establecer fecha actual por defecto en el campo de texto
         txtFecha.setText(LocalDate.now().format(DateTimeFormatter.ofPattern("dd/MM/yyyy")));
@@ -212,6 +212,16 @@ public class GestionDonacion extends javax.swing.JDialog {
         txtFecha.setText(LocalDate.now().format(DateTimeFormatter.ofPattern("dd/MM/yyyy")));
         if (cmbTipo.getItemCount() > 0) {
             cmbTipo.setSelectedIndex(0);
+        }
+    }
+
+    private void actualizarLabelMonto() {
+        if (cmbTipo.getSelectedItem() != null) {
+            if (cmbTipo.getSelectedItem().toString().equalsIgnoreCase("Alimento")) {
+                lblMonto.setText("Cantidad (kg):");
+            } else {
+                lblMonto.setText("Monto (S/.):");
+            }
         }
     }
 
@@ -459,7 +469,7 @@ public class GestionDonacion extends javax.swing.JDialog {
         btnActualizar.setBackground(new java.awt.Color(36, 75, 112));
         btnActualizar.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnActualizar.setForeground(new java.awt.Color(255, 255, 255));
-        btnActualizar.setText("Actualizar");
+        btnActualizar.setText("Ver Todo");
         btnActualizar.setName("btnActualizar"); // NOI18N
         btnActualizar.setPreferredSize(new java.awt.Dimension(91, 27));
         btnActualizar.addActionListener(this::btnActualizarActionPerformed);
@@ -592,7 +602,7 @@ public class GestionDonacion extends javax.swing.JDialog {
     }// </editor-fold>//GEN-END:initComponents
 
     private void cmbTipoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbTipoActionPerformed
-        // TODO add your handling code here:
+        actualizarLabelMonto();
     }//GEN-LAST:event_cmbTipoActionPerformed
 
     private void btnGuardarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnGuardarActionPerformed

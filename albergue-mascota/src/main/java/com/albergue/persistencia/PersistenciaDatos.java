@@ -48,7 +48,7 @@ public class PersistenciaDatos {
             implements JsonSerializer<Mascota>, JsonDeserializer<Mascota> {
 
         @Override
-        public JsonElement serialize(Mascota mascota,java.lang.reflect.Type tipo,
+        public JsonElement serialize(Mascota mascota, java.lang.reflect.Type tipo,
                 JsonSerializationContext contexto) {
 
             JsonObject objeto = contexto.serialize(
