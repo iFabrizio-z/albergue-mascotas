@@ -372,6 +372,29 @@
       "nombre": "Teddy",
       "historialClinico": [],
       "tipo": "Perro"
+    },
+    {
+      "nivelEntrenamiento": "Intermedio",
+      "conviveConOtrosPerros": true,
+      "idMascota": "M020",
+      "raza": "Doberman",
+      "edad": 7,
+      "genero": "Macho",
+      "peso": 35.0,
+      "tamaño": "68.0",
+      "estadoAdopcion": "Refugiado",
+      "nombre": "Firulais",
+      "historialClinico": [
+        {
+          "idHistorial": 1,
+          "fechaAtencion": "2026-12-03",
+          "tipoProcedimiento": "Vacunación",
+          "diagnosticoMedico": "Vacunación exitosa",
+          "tratamientoMedico": "Vacuna para Leptospirosis",
+          "nombreVeterinario": "Dr. Carlos Perez"
+        }
+      ],
+      "tipo": "Perro"
     }
   ],
   "adoptantes": [
@@ -925,6 +948,42 @@
         "historialClinico": [],
         "tipo": "Perro"
       }
+    },
+    {
+      "idSolicitud": 14,
+      "fechaSolicitud": "2026-12-03",
+      "estado": "Pendiente",
+      "adoptante": {
+        "nombre": "Diego",
+        "apellidos": "Castro Flores",
+        "dni": "99999994",
+        "direccion": "Jr. Los Alamos 180",
+        "email": "diego@ejemplo.com",
+        "telefono": "900666444"
+      },
+      "mascota": {
+        "nivelEntrenamiento": "Intermedio",
+        "conviveConOtrosPerros": true,
+        "idMascota": "M020",
+        "raza": "Doberman",
+        "edad": 7,
+        "genero": "Macho",
+        "peso": 35.0,
+        "tamaño": "68.0",
+        "estadoAdopcion": "Refugiado",
+        "nombre": "Firulais",
+        "historialClinico": [
+          {
+            "idHistorial": 1,
+            "fechaAtencion": "2026-12-03",
+            "tipoProcedimiento": "Vacunación",
+            "diagnosticoMedico": "Vacunación exitosa",
+            "tratamientoMedico": "Vacuna para Leptospirosis",
+            "nombreVeterinario": "Dr. Carlos Perez"
+          }
+        ],
+        "tipo": "Perro"
+      }
     }
   ],
   "donaciones": [
@@ -1067,6 +1126,20 @@
       "donante": "Piero Ugarte",
       "fecha": "2026-11-13",
       "tipo": "Comida"
+    },
+    {
+      "cantidadComidaKg": 5.0,
+      "idDonacion": 22,
+      "donante": "Cecilia Torres",
+      "fecha": "2026-12-03",
+      "tipo": "Comida"
+    },
+    {
+      "montoEfectivo": 580.0,
+      "idDonacion": 23,
+      "donante": "Camila Suarez",
+      "fecha": "2026-12-03",
+      "tipo": "Efectivo"
     }
   ]
 }

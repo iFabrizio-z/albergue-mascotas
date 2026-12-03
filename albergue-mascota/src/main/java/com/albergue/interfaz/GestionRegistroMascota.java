@@ -763,8 +763,8 @@ public class GestionRegistroMascota extends javax.swing.JDialog {
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                         .addComponent(cmbNivelEntrenamiento, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                                     .addGroup(javax.swing.GroupLayout.Alignment.LEADING, pnlHistFormularioLayout.createSequentialGroup()
-                                        .addComponent(btnHistGuardar, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                        .addGap(27, 27, 27)
+                                        .addComponent(btnHistGuardar, javax.swing.GroupLayout.PREFERRED_SIZE, 103, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                                         .addComponent(btnHistGuardar1, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)
                                         .addGap(18, 18, 18)
                                         .addComponent(btnHistCancelar, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -913,7 +913,7 @@ public class GestionRegistroMascota extends javax.swing.JDialog {
         btnHistActualizar.setBackground(new java.awt.Color(36, 75, 112));
         btnHistActualizar.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnHistActualizar.setForeground(new java.awt.Color(255, 255, 255));
-        btnHistActualizar.setText("Actualizar");
+        btnHistActualizar.setText("Ver Todo");
         btnHistActualizar.setFocusable(false);
 
         btnHistEliminar.setBackground(new java.awt.Color(220, 53, 69));
